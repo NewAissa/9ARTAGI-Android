@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_matches">المباريات</string>
+    <string name="nav_supporters">المناصرون</string>
+
+    <string name="adm_subtitle">إدارة منصة الجامعة التونسية لكرة القدم.</string>
+    <string name="adm_overview">نظرة عامة</string>
+    <string name="adm_management">الإدارة</string>
+    <string name="adm_recent">آخر الأنشطة</string>
+    <string name="adm_no_activity">لا توجد أنشطة حديثة بعد.</string>
+
+    <string name="adm_stat_supporters">المناصرون</string>
+    <string name="adm_stat_matches">المباريات</string>
+    <string name="adm_stat_players">لاعبو المنتخب</string>
+    <string name="adm_stat_news">المنشورات</string>
+
+    <string name="adm_tile_supporters">المناصرون</string>
+    <string name="adm_sub_matches">البرنامج والنتائج والأعلام</string>
+    <string name="adm_sub_news">مقالات وصور وفيديوهات</string>
+    <string name="adm_sub_squad">التشكيلة واللاعبون والمدرب</string>
+    <string name="adm_sub_supporters">الملفات والحسابات</string>
+</resources>

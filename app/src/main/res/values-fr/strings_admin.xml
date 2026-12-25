@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_matches">Matchs</string>
+    <string name="nav_supporters">Supporters</string>
+
+    <string name="adm_subtitle">Gérez la plateforme de la Fédération Tunisienne de Football.</string>
+    <string name="adm_overview">VUE D\'ENSEMBLE</string>
+    <string name="adm_management">GESTION</string>
+    <string name="adm_recent">ACTIVITÉS RÉCENTES</string>
+    <string name="adm_no_activity">Aucune activité récente.</string>
+
+    <string name="adm_stat_supporters">SUPPORTERS</string>
+    <string name="adm_stat_matches">MATCHS</string>
+    <string name="adm_stat_players">JOUEURS NATIONAUX</string>
+    <string name="adm_stat_news">PUBLICATIONS</string>
+
+    <string name="adm_tile_supporters">Supporters</string>
+    <string name="adm_sub_matches">Programme, scores et drapeaux</string>
+    <string name="adm_sub_news">Articles, photos et vidéos</string>
+    <string name="adm_sub_squad">Composition, joueurs et sélectionneur</string>
+    <string name="adm_sub_supporters">Profils et comptes</string>
+</resources>

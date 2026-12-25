@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_upcoming">قادمة</string>
+    <string name="cal_live">مباشر</string>
+    <string name="cal_fulltime">انتهت</string>
+    <string name="cal_postponed">مؤجلة</string>
+</resources>

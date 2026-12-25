@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Artagi">
+
+        <!-- Intro screen (view built in Java code) -->
+        <activity
+            android:name=".view.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".view.LoginActivity" android:exported="false" />
+        <activity android:name=".view.RegisterActivity" android:exported="false" />
+        <activity android:name=".view.AdminDashboardActivity" android:exported="false" />
+        <activity android:name=".view.SupporterDashboardActivity" android:exported="false" />
+
+        <!-- Home page (view defined in XML) -->
+        <activity android:name=".view.HomeActivity" android:exported="false" />
+
+        <activity android:name=".view.MatchManagementActivity" android:exported="false" />
+        <activity android:name=".view.MediaNewsManagementActivity" android:exported="false" />
+        <activity android:name=".view.SquadManagementActivity" android:exported="false" />
+        <activity android:name=".view.SupporterManagementActivity" android:exported="false" />
+        <activity android:name=".view.SupporterProfileActivity" android:exported="false" />
+        <activity android:name=".view.VisitorHomeActivity" android:exported="false" />
+        <activity android:name=".view.SupporterHomeActivity" android:exported="false" />
+        <activity android:name=".view.MyProfileActivity" android:exported="false" />
+        <activity android:name=".view.MatchesActivity" android:exported="false" />
+        <activity android:name=".view.MatchDetailActivity" android:exported="false" />
+        <activity android:name=".view.NewsFeedActivity" android:exported="false" />
+        <activity android:name=".view.NewsReaderActivity" android:exported="false" />
+        <activity android:name=".view.VideoPlayerActivity" android:exported="false" />
+        <activity android:name=".view.SupporterNationalSquadActivity" android:exported="false" />
+
+        <!-- Remembers the chosen language after the app is closed -->
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+
+    </application>
+
+</manifest>

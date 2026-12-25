@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_upcoming">À venir</string>
+    <string name="cal_live">En direct</string>
+    <string name="cal_fulltime">Terminé</string>
+    <string name="cal_postponed">Reporté</string>
+</resources>

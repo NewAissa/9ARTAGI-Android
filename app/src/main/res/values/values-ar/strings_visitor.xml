@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_news">الأخبار</string>
+    <string name="nav_calendar">الروزنامة</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="section_discover">اكتشف 9ARTAGI</string>
+    <string name="discover_hint">اضغط على خاصية. سجل الدخول لفتحها.</string>
+    <string name="feat_sub_matches">البرنامج والنتائج والمنتخبات</string>
+    <string name="feat_sub_news">الأخبار الرسمية والوسائط</string>
+    <string name="feat_sub_squad">اللاعبون والإطار الفني</string>
+    <string name="feat_sub_tickets">احجز مقعدك عبر الإنترنت</string>
+    <string name="feat_sub_shop">القمصان والتجهيزات الرسمية</string>
+    <string name="feat_sub_support">أرسل لنا طلبك</string>
+    <string name="banner_title">انضم إلى المناصرين</string>
+    <string name="banner_text">سجل الدخول لشراء التذاكر وطلب المنتجات الرسمية ومتابعة طلباتك.</string>
+    <string name="login_required_title">تسجيل الدخول مطلوب</string>
+    <string name="login_required_message">يرجى تسجيل الدخول لاستعمال %1$s.</string>
+    <string name="dialog_cancel">إلغاء</string>
+</resources>

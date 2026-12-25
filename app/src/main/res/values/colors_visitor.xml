@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Visitor / supporter zone. Base palette (red, red_dark, black, cream, cream_60, white) already exists. -->
+    <color name="sheet_bg">#FAF4E8</color>
+    <color name="ink_60">#99171311</color>
+    <color name="ink_40">#66171311</color>
+    <color name="red_tint">#26B51F24</color>
+</resources>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F3E8">
+
+    <!-- HEADER -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp"
+        android:background="#F8F3E8">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="9ARTAGI / ADMINISTRATION"
+            android:textColor="#C90020"
+            android:textStyle="bold"
+            android:textSize="12sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="National Squad Builder"
+            android:textColor="#191919"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TACTICAL FORMATION"
+            android:textColor="#191919"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <!-- FORMATION SELECTOR -->
+
+        <Spinner
+            android:id="@+id/spFormation"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="#C90020"/>
+
+        <!-- GENERATE BUTTON -->
+
+        <Button
+            android:id="@+id/btnCreateSquad"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="GENERATE TACTICAL PITCH"
+            android:textColor="#F8F3E8"
+            android:textStyle="bold"
+            android:backgroundTint="#C90020"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+    <!-- PITCH TITLE -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="STARTING XI"
+        android:textColor="#191919"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="8dp"/>
+
+    <!-- DYNAMIC FOOTBALL PITCH -->
+
+    <com.ftf.artagi.view.SquadPitchView
+        android:id="@+id/squadPitch"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- ADMIN ACTIONS -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:background="#F8F3E8">
+
+        <Button
+            android:id="@+id/btnAddPlayer"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="+ ADD PLAYER"
+            android:textColor="#191919"
+            android:textStyle="bold"
+            android:backgroundTint="#E8DDCA"/>
+
+        <Button
+            android:id="@+id/btnSaveSquad"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="SAVE SQUAD"
+            android:textColor="#F8F3E8"
+            android:textStyle="bold"
+            android:backgroundTint="#C90020"/>
+
+    </LinearLayout>
+
+</LinearLayout>

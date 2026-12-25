@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="red">#D9071B</color>
+    <color name="red_dark">#8F0510</color>
+    <color name="black">#111111</color>
+    <color name="cream">#F3EBD8</color>
+    <!-- Cream at 60% opacity (alpha 0x99), same cream as the logo background -->
+    <color name="cream_60">#99F3EBD8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="input_stroke">#CDBE9F</color>
+    <color name="input_fill">#FFFDF7</color>
+</resources>

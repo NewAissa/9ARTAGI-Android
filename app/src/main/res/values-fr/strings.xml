@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">9ARTAGI</string>
+    <string name="welcome_title">Bienvenue sur 9ARTAGI</string>
+    <string name="welcome_subtitle">Plateforme intelligente de gestion de la Fédération Tunisienne de Football</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_register">Créer un compte</string>
+    <string name="btn_visitor">Continuer en tant que visiteur</string>
+    <string name="coming_soon">Bientôt disponible dans une prochaine étape</string>
+    <string name="footer_rights">© 2027 9ARTAGI - FTF | Tous droits réservés</string>
+    <string name="cd_logo_9artagi">Logo 9ARTAGI</string>
+    <string name="cd_logo_ftf">Logo de la Fédération Tunisienne de Football</string>
+
+    <string name="login_title">Connexion</string>
+    <string name="register_title">Créer votre compte</string>
+    <string name="hint_name">Nom complet</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_phone">Téléphone (facultatif)</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="hint_confirm">Confirmer le mot de passe</string>
+    <string name="link_no_account">Pas encore de compte ? Créez-en un</string>
+    <string name="link_have_account">Vous avez déjà un compte ? Connectez-vous</string>
+
+    <string name="err_name">Veuillez saisir votre nom complet (3 caractères minimum).</string>
+    <string name="err_email">Veuillez saisir une adresse e-mail valide.</string>
+    <string name="err_phone">Veuillez saisir un numéro de téléphone valide.</string>
+    <string name="err_password_short">Le mot de passe doit contenir au moins 6 caractères.</string>
+    <string name="err_password_match">Les mots de passe ne correspondent pas.</string>
+    <string name="err_email_exists">Cette adresse e-mail est déjà utilisée.</string>
+    <string name="err_generic">Une erreur s\'est produite. Veuillez réessayer.</string>
+    <string name="err_login_failed">Adresse e-mail ou mot de passe incorrect.</string>
+    <string name="err_fields_empty">Veuillez saisir votre adresse e-mail et votre mot de passe.</string>
+    <string name="msg_register_success">Compte créé avec succès. Vous pouvez maintenant vous connecter.</string>
+    <string name="msg_login_required">Veuillez vous connecter pour utiliser cette fonctionnalité.</string>
+
+    <string name="role_admin">Administrateur</string>
+    <string name="role_supporter">Supporter</string>
+    <string name="role_visitor">Visiteur</string>
+    <string name="welcome_user">Bienvenue, %1$s</string>
+    <string name="welcome_visitor">Bienvenue, visiteur</string>
+    <string name="btn_logout">Se déconnecter</string>
+
+    <string name="tile_accounts">Comptes et rôles</string>
+    <string name="tile_players">Joueurs et staff technique</string>
+    <string name="tile_matches">Matchs et résultats</string>
+    <string name="tile_news">Actualités et médias</string>
+    <string name="tile_complaints">Réclamations</string>
+    <string name="tile_contracts">Sponsors et contrats</string>
+    <string name="tile_squad">Équipe nationale</string>
+    <string name="tile_tickets">Billetterie</string>
+    <string name="tile_shop">Boutique officielle</string>
+    <string name="tile_orders">Mes commandes</string>
+
+    <string name="supporter_profile_title">Profil du supporter</string>
+    <string name="supporter_profile_subtitle">Consulter et gérer les informations du supporter</string>
+    <string name="supporter_full_name">Nom complet</string>
+    <string name="supporter_email">Adresse e-mail</string>
+    <string name="supporter_phone">Numéro de téléphone</string>
+    <string name="supporter_role">Rôle du compte</string>
+    <string name="supporter_status">Statut du compte</string>
+    <string name="supporter_loading">Chargement...</string>
+    <string name="supporter_not_provided">Non renseigné</string>
+    <string name="supporter_no_phone">Non renseigné</string>
+    <string name="supporter_active">ACTIF</string>
+    <string name="supporter_inactive">INACTIF</string>
+    <string name="supporter_activate">Activer le compte du supporter</string>
+    <string name="supporter_deactivate">Désactiver le compte du supporter</string>
+    <string name="supporter_change_status">Modifier le statut du compte</string>
+    <string name="supporter_back">Retour à la liste des supporters</string>
+    <string name="supporter_confirm_title">Confirmer le statut du compte</string>
+    <string name="supporter_confirm_activate">Voulez-vous vraiment activer le compte de ce supporter ?</string>
+    <string name="supporter_confirm_deactivate">Voulez-vous vraiment désactiver le compte de ce supporter ?</string>
+    <string name="supporter_confirm">Confirmer</string>
+    <string name="supporter_cancel">Annuler</string>
+    <string name="supporter_activated_message">Le compte du supporter a été activé.</string>
+    <string name="supporter_deactivated_message">Le compte du supporter a été désactivé.</string>
+    <string name="supporter_not_found">Supporter introuvable.</string>
+    <string name="supporter_invalid">Supporter invalide.</string>
+    <string name="supporter_detail_value">%1$s\n%2$s</string>
+
+    <string name="mx_title">Matchs</string>
+    <string name="mx_back">Retour</string>
+    <string name="mx_tab_upcoming">À venir</string>
+    <string name="mx_tab_results">Résultats</string>
+    <string name="mx_tab_all">Tous</string>
+    <string name="mx_empty">Aucun match à afficher.</string>
+    <string name="mx_vs">VS</string>
+    <string name="mx_status_scheduled">À venir</string>
+    <string name="mx_status_played">Terminé</string>
+    <string name="mx_status_postponed">Reporté</string>
+    <string name="mx_detail_title">Détails du match</string>
+    <string name="mx_label_date">Date</string>
+    <string name="mx_label_time">Coup d’envoi</string>
+    <string name="mx_label_venue">Stade</string>
+    <string name="mx_type_official">Match officiel</string>
+    <string name="mx_type_friendly">Match amical</string>
+    <string name="mx_share">Partager</string>
+    <string name="mx_calendar">Ajouter au calendrier</string>
+    <string name="mx_map">Ouvrir le stade sur la carte</string>
+    <string name="mx_no_app">Aucune application disponible pour cette action.</string>
+    <string name="mx_share_text">%1$s vs %2$s - %3$s, %4$s - %5$s (9ARTAGI)</string>
+    <string name="nf_title">Actualités</string>
+    <string name="nf_all">Tous</string>
+    <string name="nf_empty">Aucune actualité publiée.</string>
+    <string name="nf_photos">%1$d photos</string>
+    <string name="nf_videos">%1$d vidéos</string>
+    <string name="nf_reader_title">Actualité</string>
+    <string name="nf_label_photos">Photos</string>
+    <string name="nf_label_videos">Vidéos</string>
+    <string name="nf_share">Partager</string>
+    <string name="nf_video_error">Cette vidéo ne peut pas être lue.</string>
+
+    <!-- ÉQUIPE NATIONALE -->
+    <string name="national_squad">Équipe nationale</string>
+    <string name="national_team">ÉQUIPE NATIONALE DE TUNISIE</string>
+    <string name="next_match">PROCHAIN MATCH</string>
+    <string name="starting_xi">Onze de départ</string>
+    <string name="formation">FORMATION</string>
+    <string name="formation_value">FORMATION : %1$s</string>
+    <string name="technical_staff">STAFF TECHNIQUE</string>
+    <string name="head_coach">SÉLECTIONNEUR</string>
+    <string name="national_coach_name">Sélectionneur national</string>
+    <string name="official_squad_footer">ÉQUIPE NATIONALE OFFICIELLE • 9ARTAGI</string>
+
+    <!-- MESSAGES -->
+    <string name="loading_squad">Chargement de l\'équipe nationale...</string>
+    <string name="no_upcoming_match">Aucun prochain match publié n\'est disponible.</string>
+    <string name="no_match_48_hours">Aucun match prévu dans les prochaines 48 heures.</string>
+    <string name="lineup_not_published">La composition de l\'équipe n\'a pas encore été publiée.</string>
+    <string name="lineup_incomplete">La composition officielle est actuellement incomplète.</string>
+
+
+    <string name="application_settings">Paramètres de l\'application</string>
+    <string name="language_description">Choisissez la langue de votre application</string>
+    <string name="language_title">Choisir la langue</string>
+    <string name="language_english">🇬🇧 English</string>
+    <string name="language_french">🇫🇷 Français</string>
+    <string name="language_arabic">🇹🇳 العربية</string>
+    <string name="language_cancel">Annuler</string>
+    <string name="language_button">Langue : %1$s</string>
+
+    <string name="sq_coach_label">Sélectionneur national</string>
+    <string name="sq_coach_role">Entraîneur principal</string>
+    <string name="sq_coach_empty">Sélectionneur non défini</string>
+    <string name="sq_coach_tap">Touchez pour ajouter le sélectionneur</string>
+    <string name="sq_coach_name_hint">Nom complet du sélectionneur</string>
+    <string name="sq_choose_photo">Choisir une photo</string>
+    <string name="sq_save">Enregistrer</string>
+    <string name="sq_cancel">Annuler</string>
+    <string name="sq_err_coach_name">Saisissez le nom complet du sélectionneur (3 caractères minimum).</string>
+
+</resources>

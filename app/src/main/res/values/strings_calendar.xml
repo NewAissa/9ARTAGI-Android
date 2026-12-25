@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_upcoming">Upcoming</string>
+    <string name="cal_live">Live</string>
+    <string name="cal_fulltime">Full time</string>
+    <string name="cal_postponed">Postponed</string>
+</resources>

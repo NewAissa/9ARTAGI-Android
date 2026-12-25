@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Home</string>
+    <string name="nav_news">News</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_profile">My 9ARTAGI</string>
+    <string name="section_discover">DISCOVER 9ARTAGI</string>
+    <string name="discover_hint">Tap a feature. Log in to unlock it.</string>
+    <string name="feat_sub_matches">Schedules, scores and teams</string>
+    <string name="feat_sub_news">Official updates and media</string>
+    <string name="feat_sub_squad">Players and technical staff</string>
+    <string name="feat_sub_tickets">Book your seat online</string>
+    <string name="feat_sub_shop">Jerseys and official gear</string>
+    <string name="feat_sub_support">Send us your request</string>
+    <string name="banner_title">Join the supporters</string>
+    <string name="banner_text">Log in to buy tickets, shop official merchandise and follow your orders.</string>
+    <string name="login_required_title">Login required</string>
+    <string name="login_required_message">Please log in to use %1$s.</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="supporter_space">Your supporter space</string>
+    <string name="section_quick">QUICK ACCESS</string>
+    <string name="btn_my_tickets">My tickets</string>
+    <string name="sub_orders">Track your purchases</string>
+    <string name="sub_profile">Your account details</string>
+
+</resources>

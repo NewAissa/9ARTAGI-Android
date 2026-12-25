@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">9ARTAGI</string>
+    <string name="welcome_title">مرحبا بكم في 9ARTAGI</string>
+    <string name="welcome_subtitle">منصة ذكية لإدارة أعمال الجامعة التونسية لكرة القدم</string>
+    <string name="btn_login">تسجيل الدخول</string>
+    <string name="btn_register">إنشاء حساب</string>
+    <string name="btn_visitor">المتابعة كزائر</string>
+    <string name="coming_soon">قريباً في المرحلة القادمة</string>
+    <string name="footer_rights">© 2027 9ARTAGI - FTF | جميع الحقوق محفوظة</string>
+    <string name="cd_logo_9artagi">شعار 9ARTAGI</string>
+    <string name="cd_logo_ftf">شعار الجامعة التونسية لكرة القدم</string>
+
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="register_title">إنشاء حسابك</string>
+    <string name="hint_name">الاسم الكامل</string>
+    <string name="hint_email">البريد الإلكتروني</string>
+    <string name="hint_phone">رقم الهاتف (اختياري)</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="hint_confirm">تأكيد كلمة المرور</string>
+    <string name="link_no_account">ليس لديك حساب؟ أنشئ حساباً</string>
+    <string name="link_have_account">لديك حساب بالفعل؟ سجل الدخول</string>
+
+    <string name="err_name">يرجى إدخال الاسم الكامل (3 أحرف على الأقل).</string>
+    <string name="err_email">يرجى إدخال بريد إلكتروني صالح.</string>
+    <string name="err_phone">يرجى إدخال رقم هاتف صالح.</string>
+    <string name="err_password_short">يجب أن تتكون كلمة المرور من 6 أحرف على الأقل.</string>
+    <string name="err_password_match">كلمتا المرور غير متطابقتين.</string>
+    <string name="err_email_exists">هذا البريد الإلكتروني مستخدم بالفعل.</string>
+    <string name="err_generic">حدث خطأ ما. يرجى المحاولة مجدداً.</string>
+    <string name="err_login_failed">البريد الإلكتروني أو كلمة المرور غير صحيحة.</string>
+    <string name="err_fields_empty">يرجى إدخال البريد الإلكتروني وكلمة المرور.</string>
+    <string name="msg_register_success">تم إنشاء الحساب بنجاح. يمكنك تسجيل الدخول الآن.</string>
+    <string name="msg_login_required">يرجى تسجيل الدخول لاستخدام هذه الخاصية.</string>
+
+    <string name="role_admin">مسؤول النظام</string>
+    <string name="role_supporter">مناصر</string>
+    <string name="role_visitor">زائر</string>
+    <string name="welcome_user">مرحباً، %1$s</string>
+    <string name="welcome_visitor">مرحباً بك أيها الزائر</string>
+    <string name="btn_logout">تسجيل الخروج</string>
+
+    <string name="tile_accounts">الحسابات والصلاحيات</string>
+    <string name="tile_players">اللاعبون والإطار الفني</string>
+    <string name="tile_matches">المباريات والنتائج</string>
+    <string name="tile_news">الأخبار والوسائط الإعلامية</string>
+    <string name="tile_complaints">الشكاوى</string>
+    <string name="tile_contracts">الرعاة والعقود</string>
+    <string name="tile_squad">المنتخب الوطني</string>
+    <string name="tile_tickets">التذاكر</string>
+    <string name="tile_shop">المتجر الرسمي</string>
+    <string name="tile_orders">طلباتي</string>
+
+    <string name="supporter_profile_title">الملف الشخصي للمناصر</string>
+    <string name="supporter_profile_subtitle">عرض وإدارة معلومات المناصر</string>
+    <string name="supporter_full_name">الاسم الكامل</string>
+    <string name="supporter_email">البريد الإلكتروني</string>
+    <string name="supporter_phone">رقم الهاتف</string>
+    <string name="supporter_role">دور الحساب</string>
+    <string name="supporter_status">حالة الحساب</string>
+    <string name="supporter_loading">جارٍ التحميل...</string>
+    <string name="supporter_not_provided">غير متوفر</string>
+    <string name="supporter_no_phone">غير متوفر</string>
+    <string name="supporter_active">نشط</string>
+    <string name="supporter_inactive">غير نشط</string>
+    <string name="supporter_activate">تفعيل حساب المناصر</string>
+    <string name="supporter_deactivate">تعطيل حساب المناصر</string>
+    <string name="supporter_change_status">تغيير حالة الحساب</string>
+    <string name="supporter_back">العودة إلى قائمة المناصرين</string>
+    <string name="supporter_confirm_title">تأكيد حالة الحساب</string>
+    <string name="supporter_confirm_activate">هل أنت متأكد من رغبتك في تفعيل حساب هذا المناصر؟</string>
+    <string name="supporter_confirm_deactivate">هل أنت متأكد من رغبتك في تعطيل حساب هذا المناصر؟</string>
+    <string name="supporter_confirm">تأكيد</string>
+    <string name="supporter_cancel">إلغاء</string>
+    <string name="supporter_activated_message">تم تفعيل حساب المناصر بنجاح.</string>
+    <string name="supporter_deactivated_message">تم تعطيل حساب المناصر بنجاح.</string>
+    <string name="supporter_not_found">لم يتم العثور على المناصر.</string>
+    <string name="supporter_invalid">بيانات المناصر غير صالحة.</string>
+    <string name="supporter_detail_value">%1$s\n%2$s</string>
+    <string name="mx_title">المباريات</string>
+    <string name="mx_back">رجوع</string>
+    <string name="mx_tab_upcoming">القادمة</string>
+    <string name="mx_tab_results">النتائج</string>
+    <string name="mx_tab_all">الكل</string>
+    <string name="mx_empty">لا توجد مباريات بعد.</string>
+    <string name="mx_vs">ضد</string>
+    <string name="mx_status_scheduled">قادمة</string>
+    <string name="mx_status_played">انتهت</string>
+    <string name="mx_status_postponed">مؤجلة</string>
+    <string name="mx_detail_title">تفاصيل المباراة</string>
+    <string name="mx_label_date">التاريخ</string>
+    <string name="mx_label_time">وقت البداية</string>
+    <string name="mx_label_venue">الملعب</string>
+    <string name="mx_type_official">مباراة رسمية</string>
+    <string name="mx_type_friendly">مباراة ودية</string>
+    <string name="mx_share">مشاركة</string>
+    <string name="mx_calendar">إضافة إلى التقويم</string>
+    <string name="mx_map">فتح الملعب في الخريطة</string>
+    <string name="mx_no_app">لا يوجد تطبيق متاح لهذا الإجراء.</string>
+    <string name="mx_share_text">%1$s ضد %2$s - %3$s، %4$s - %5$s (9ARTAGI)</string>
+    <string name="nf_title">الأخبار</string>
+    <string name="nf_all">الكل</string>
+    <string name="nf_empty">لا توجد أخبار منشورة بعد.</string>
+    <string name="nf_photos">%1$d صور</string>
+    <string name="nf_videos">%1$d فيديوهات</string>
+    <string name="nf_reader_title">الخبر</string>
+    <string name="nf_label_photos">الصور</string>
+    <string name="nf_label_videos">الفيديوهات</string>
+    <string name="nf_share">مشاركة</string>
+    <string name="nf_video_error">لا يمكن تشغيل هذا الفيديو.</string>
+
+    <!-- المنتخب الوطني -->
+    <string name="national_squad">المنتخب الوطني</string>
+    <string name="national_team">المنتخب الوطني التونسي لكرة القدم</string>
+    <string name="next_match">المباراة القادمة</string>
+    <string name="starting_xi">التشكيلة الأساسية</string>
+    <string name="formation">الخطة التكتيكية</string>
+    <string name="formation_value">الخطة التكتيكية: %1$s</string>
+    <string name="technical_staff">الإطار الفني</string>
+    <string name="head_coach">المدرب الوطني</string>
+    <string name="national_coach_name">المدرب الوطني</string>
+    <string name="official_squad_footer">المنتخب الوطني الرسمي • 9ARTAGI</string>
+
+    <!-- رسائل الحالة -->
+    <string name="loading_squad">جاري تحميل المنتخب الوطني...</string>
+    <string name="no_upcoming_match">لا توجد مباراة قادمة منشورة.</string>
+    <string name="no_match_48_hours">لا توجد مباراة خلال الـ 48 ساعة القادمة.</string>
+    <string name="lineup_not_published">لم يتم نشر التشكيلة الأساسية بعد.</string>
+    <string name="lineup_incomplete">التشكيلة الرسمية غير مكتملة حالياً.</string>
+
+    <string name="sq_coach_label">مدرب المنتخب الوطني</string>
+    <string name="sq_coach_role">المدرب الرئيسي</string>
+    <string name="sq_coach_empty">لم يتم تحديد المدرب بعد</string>
+    <string name="sq_coach_tap">اضغط لإضافة المدرب</string>
+    <string name="sq_coach_name_hint">الاسم الكامل للمدرب</string>
+    <string name="sq_choose_photo">اختيار صورة</string>
+    <string name="sq_save">حفظ</string>
+    <string name="sq_cancel">إلغاء</string>
+    <string name="sq_err_coach_name">أدخل الاسم الكامل للمدرب (3 أحرف على الأقل).</string>
+
+    <string name="application_settings">إعدادات التطبيق</string>
+    <string name="language_description">اختر لغة التطبيق</string>
+    <string name="language_title">اختر اللغة</string>
+    <string name="language_english">🇬🇧 English</string>
+    <string name="language_french">🇫🇷 Français</string>
+    <string name="language_arabic">🇹🇳 العربية</string>
+    <string name="language_cancel">إلغاء</string>
+    <string name="language_button">اللغة: %1$s</string>
+
+</resources>

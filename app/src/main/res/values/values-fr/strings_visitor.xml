@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_news">Actualités</string>
+    <string name="nav_calendar">Calendrier</string>
+    <string name="nav_profile">Mon 9ARTAGI</string>
+    <string name="section_discover">DÉCOUVRIR 9ARTAGI</string>
+    <string name="discover_hint">Touchez une fonction. Connectez-vous pour la débloquer.</string>
+    <string name="feat_sub_matches">Programme, scores et équipes</string>
+    <string name="feat_sub_news">Actualités officielles et médias</string>
+    <string name="feat_sub_squad">Joueurs et staff technique</string>
+    <string name="feat_sub_tickets">Réservez votre place en ligne</string>
+    <string name="feat_sub_shop">Maillots et équipements officiels</string>
+    <string name="feat_sub_support">Envoyez-nous votre demande</string>
+    <string name="banner_title">Rejoignez les supporters</string>
+    <string name="banner_text">Connectez-vous pour acheter des billets, commander des articles officiels et suivre vos commandes.</string>
+    <string name="login_required_title">Connexion requise</string>
+    <string name="login_required_message">Veuillez vous connecter pour utiliser %1$s.</string>
+    <string name="dialog_cancel">Annuler</string>
+</resources>
